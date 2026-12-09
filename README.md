@@ -38,7 +38,7 @@
 
 - **Application development:** Python, TypeScript, and React for backend logic and interfaces that make evidence and timelines easy to inspect.
 - **AI integration:** OpenAI API, function calling, and MCP to connect models to narrowly scoped tools and structured results.
-- **AI-assisted coding:** Cursor and Grok Build.
+- **AI-assisted coding:** Grok Build / Cursor, OpenAI Codex, Gemini Antigravity.
 - **Testing and delivery:** pytest for repeatable checks, Docker for consistent local environments, and GitHub Actions for CI.
 
 </details>
