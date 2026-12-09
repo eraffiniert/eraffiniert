@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="303" viewBox="0 0 1000 303">
+<title>eraffiniert — Engineering intelligence.</title>
+<defs><pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#262B33" stroke-width="1"/></pattern></defs>
+<rect width="1000" height="303" rx="18" fill="#14171B"/>
+<rect x="1" y="1" width="998" height="301" rx="17" fill="url(#grid)" stroke="#323740"/>
+<g fill="none" stroke="#9D7357" stroke-width="2.5"><path d="M712 89h126v66h97V92M773 89V50M838 155h-58v61h103v34"/><g fill="#14171B"><circle cx="712" cy="89" r="7"/><circle cx="773" cy="50" r="7"/><circle cx="838" cy="155" r="8" fill="#D99D70"/><circle cx="935" cy="92" r="7"/><circle cx="883" cy="250" r="7"/></g></g>
+<g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+<text x="57" y="56" fill="#AEB8C5" font-size="17" font-weight="600" letter-spacing="3">BUILDER PORTFOLIO</text>
+<text x="54" y="130" fill="#D99D70" font-size="72" font-weight="750" letter-spacing="-2"><tspan fill="#F2F4F7">e</tspan>raffiniert</text>
+<path d="M58 156h67" stroke="#D99D70" stroke-width="4"/>
+<text x="57" y="203" fill="#F2F4F7" font-size="35" font-weight="650">Engineering intelligence.</text>
+<text x="57" y="245" fill="#AEB8C5" font-size="22">AI agents, incident response &amp; reliable systems</text>
+</g></svg>
